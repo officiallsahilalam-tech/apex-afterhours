@@ -1,0 +1,3 @@
+(function(){
+const ready=(async()=>{const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js";document.head.appendChild(s);await new Promise((r,j)=>{s.onload=r;s.onerror=j});const py=await loadPyodide();window.__runPython=code=>{let out=[];py.setStdout({batched:s=>out.push(s)});py.setStderr({batched:s=>out.push(s)});try{py.runPython(code);return out.join("").trim()||"Code executed successfully (no printed output)"}catch(e){return "Python error: "+e.message}};return true})();window.__pythonReady=ready;
+})();
