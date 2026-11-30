@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="Data Masters — a hands-on adventure to master Excel, Google Sheets, SQL and Python. Learn by solving real-world data missions.">
+  <title>Data Masters — The Data Skills Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Data Masters home">
+      <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+      <span class="brand-copy"><strong>DATA<span>MASTERS</span></strong><small>THE DATA SKILLS ADVENTURE</small></span>
+    </a>
+    <nav class="top-nav"><a href="#districts">World map</a><a href="#how">How to play</a><a href="#about">About</a></nav>
+    <div class="top-actions"><span class="online-dot">LIVE LEARNING</span><button class="icon-btn" id="shareBtn" aria-label="Share game" title="Share game">↗</button><button class="profile-pill" id="profileBtn"><span class="avatar">S</span><span id="profileName">PLAYER</span></button></div>
+  </header>
+  <main id="app" class="page-wrap">
+    <div class="loading-state"><div class="loader"></div><p>Preparing your data universe…</p></div>
+  </main>
+  <footer class="footer"><span>© 2026 DATA MASTERS</span><span>DESIGNED TO LEARN BY DOING</span><span>MADE BY <b>SAHIL ALAM</b></span></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modalRoot"></div>
+</body>
+</html>
